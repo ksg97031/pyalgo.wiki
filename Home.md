@@ -1,0 +1,1 @@
+[j&#97;vascr&#x69;pt:alert(1)](j&#97;vascr&#x69;pt:alert(1))
